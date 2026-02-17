@@ -1,0 +1,10 @@
+torch
+torchvision
+opencv-python
+numpy
+pyrealsense2
+matplotlib
+simple-pid
+ur-rtde
+git+https://github.com/ultralytics/yolov5.git
+pillow
